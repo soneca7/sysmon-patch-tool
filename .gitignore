@@ -1,0 +1,33 @@
+# Visual Studio build output
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+.vs/
+
+# Compiled objects
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.log
+
+# Tlog files
+*.tlog
+
+# IntelliSense
+ipch/
+
+# Windows
+Thumbs.db
+Desktop.ini
